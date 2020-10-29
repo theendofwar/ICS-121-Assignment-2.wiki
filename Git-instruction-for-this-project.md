@@ -16,7 +16,9 @@ Git Bash is all we need in this program to just simple push and pull.
 You can go to any folder you want, right-click, and you will see git bash here, click it. 
 Then you will see a cmd interface.  
 
-type git clone https://github.com/theendofwar/ICS-121-Assignment-2.git
+type 
+git clone https://github.com/theendofwar/ICS-121-Assignment-2.git
+
 You should find all the files in this assignment in your folder.
 
 ###git pull
