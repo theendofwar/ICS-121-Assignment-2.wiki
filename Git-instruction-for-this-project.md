@@ -10,9 +10,9 @@ Git Bash is all we need in this program to just simple push and pull.
 
 (Maybe you should have your own GitHub account)
 
-##Steps
+## Steps
 
-###git clone
+### git clone
 You can go to any folder you want, right-click, and you will see git bash here, click it. 
 Then you will see a cmd interface.  
 
@@ -21,12 +21,12 @@ git clone https://github.com/theendofwar/ICS-121-Assignment-2.git
 
 You should find all the files in this assignment in your folder.
 
-###git pull
+### git pull
 when you want to use the update of this project at any time, git bash here
 Then type git pull
 you should get a message from the terminal says you are up to date.
 
-###git push
+### git push
 when you want to push something on Github, you should first add by type in 
 git add .
 then you could type in
